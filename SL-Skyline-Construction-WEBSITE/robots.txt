@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.slskylineconstruction.co.uk/sitemap.xml
